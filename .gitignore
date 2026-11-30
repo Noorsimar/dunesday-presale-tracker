@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/*.sqlite*
+reports/
+.pytest_cache/
+*.egg-info/
+
+# Local test inputs
+config/one.csv
+
+# Local notes
+posts/
+HANDOFF.md
+TEST_REPORT.md
